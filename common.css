@@ -524,6 +524,141 @@ body.transcript-page {
     font-size: 1rem;
   }
 }
+
+/* ===== 1000 Followers Challenge ===== */
+.follower-challenge {
+    max-width: 760px;
+    margin: 24px auto;
+    padding: 22px 24px;
+    box-sizing: border-box;
+    color: #f7f8fc;
+    background: linear-gradient(135deg, #202b43, #34435f);
+    border: 1px solid #52617b;
+    border-radius: 12px;
+    line-height: 1.7;
+}
+
+.follower-challenge .challenge-label {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 3px 10px;
+    color: #26334b;
+    background: #f5c66a;
+    border-radius: 20px;
+    font-size: 0.72rem;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+}
+
+.follower-challenge h2 {
+    margin: 0 0 12px;
+    color: #fff;
+    font-size: 1.25rem;
+}
+
+.follower-challenge .count {
+    margin: 8px 0 2px;
+    color: #ffd47e;
+    font-size: 2rem;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.follower-challenge .count small {
+    color: #dce3ef;
+    font-size: 0.8rem;
+    font-weight: normal;
+}
+
+.follower-challenge .progress {
+    height: 8px;
+    margin: 12px 0 6px;
+    overflow: hidden;
+    background: #596780;
+    border-radius: 10px;
+}
+
+.follower-challenge .progress span {
+    display: block;
+    width: 94.4%;
+    height: 100%;
+    background: #f5c66a;
+    border-radius: 10px;
+}
+
+.follower-challenge .remaining {
+    margin: 0 0 16px;
+    color: #ffd47e;
+    font-weight: bold;
+}
+
+.follower-challenge .challenge-message {
+    margin: 0 0 12px;
+}
+
+.follower-challenge .challenge-cta {
+    margin-top: 18px;
+    padding: 14px;
+    background: rgba(255,255,255,0.10);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.follower-challenge .challenge-button {
+    display: block;
+    max-width: 420px;
+    margin: 12px auto 4px;
+    padding: 12px 16px;
+    color: #26334b;
+    background: #f5c66a;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    transition: opacity 0.2s;
+}
+
+.follower-challenge .challenge-button:hover {
+    opacity: 0.85;
+}
+
+.follower-challenge .challenge-link-note {
+    margin: 4px 0 0;
+    color: #dce3ef;
+    font-size: 0.75rem;
+}
+
+.follower-challenge .translations {
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(255,255,255,0.25);
+    color: #e0e6f0;
+    font-size: 0.85rem;
+}
+
+.follower-challenge .translations p {
+    margin: 5px 0;
+}
+
+.follower-challenge .translations strong {
+    color: #fff;
+}
+
+@media (max-width: 600px) {
+    .follower-challenge {
+        margin: 18px 0;
+        padding: 18px 16px;
+    }
+
+    .follower-challenge h2 {
+        font-size: 1.1rem;
+    }
+
+    .follower-challenge .count {
+        font-size: 1.8rem;
+    }
+}
+
 /* 検索入力欄を横に広げる */
 .archive-index .search-box {
   display: flex;
