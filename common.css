@@ -742,3 +742,11 @@ body.transcript-page {
     padding-top: 12px;
     border-top: 1px solid #52617b;
 }
+
+@media (max-width: 600px) {
+    .follower-challenge {
+        margin: 16px 0 24px;
+        padding: 12px 14px;
+        font-size: 0.82rem;
+    }
+}
