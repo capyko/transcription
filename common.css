@@ -47,7 +47,7 @@ body.archive-index {
 }
 
 .archive-index header {
-    margin-bottom: 20px;
+    margin-bottom: 8px;
 }
 
 .archive-index h1 {
@@ -546,7 +546,7 @@ body.transcript-page {
 /* 1000 Followers Challenge */
 .follower-challenge {
     max-width: 760px;
-    margin: 12px auto 24px;
+    margin: 4px auto 24px;
     padding: 14px 22px;
     box-sizing: border-box;
     color: #f7f8fc;
